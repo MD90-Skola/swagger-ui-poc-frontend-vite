@@ -1,0 +1,65 @@
+:root{--bg:#f6f7fb;--card:#fff;--text:#111;--muted:#6b7280;--border:#e5e7eb;--accent:#111827;--ok:#10b981;--warn:#f59e0b;--danger:#ef4444}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+.container{max-width:980px;margin:24px auto;padding:0 16px}
+.topbar{background:#fff;border-bottom:1px solid var(--border)}
+.nav{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center}
+.brand{font-weight:800;text-decoration:none;color:var(--accent)}
+.spacer{flex:1}
+button{border:0;border-radius:8px;padding:8px 12px;cursor:pointer;background:var(--accent);color:#fff}
+button.ghost{background:#e5e7eb;color:#111}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:16px}
+input,textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:#f9fafb}
+label{display:block;font-weight:600;margin:8px 0 4px}
+.row{display:flex;gap:12px;align-items:center}
+.col{flex:1}
+.muted{color:var(--muted)}
+.list{list-style:none;padding:0;margin:0}
+.badge{font-size:12px;padding:2px 8px;border-radius:999px;background:#e5e7eb;text-transform:uppercase}
+.badge.approved{background:#d1fae5;color:#065f46}
+.badge.canceled{background:#fee2e2;color:#7f1d1d}
+
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 400px;
+    margin: 40px auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.card p.muted {
+    margin: 0 0 20px;
+    color: #6b7280;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1f2937;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #111827;
+}
+
